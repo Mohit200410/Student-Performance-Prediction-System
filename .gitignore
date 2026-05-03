@@ -1,0 +1,82 @@
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# JUPYTER NOTEBOOKS
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# STREAMLIT
+# =========================
+.streamlit/
+
+# =========================
+# MODELS (VERY IMPORTANT)
+# =========================
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# =========================
+# DATA (DON'T PUSH LARGE OR RAW DATA)
+# =========================
+data/
+*.csv
+*.parquet
+
+# (optional if you want dataset in repo, remove above line for data/)
+
+# =========================
+# LOGS
+# =========================
+logs/
+*.log
+
+# =========================
+# ENV FILES
+# =========================
+.env
+.env.local
+.env.*
+
+# =========================
+# IDE / EDITORS
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# FASTAPI / STREAMLIT CACHE
+# =========================
+__pycache__/
+*.cache
+
+# =========================
+# MISC
+# =========================
+*.tmp
+*.bak
